@@ -1,0 +1,11 @@
+services:
+  db:
+    image: postgres:16
+    environment:
+      POSTGRES_DB: crss
+      POSTGRES_USER: crss
+      POSTGRES_PASSWORD: crss
+    ports: ["5432:5432"]
+    volumes: ["crss-data:/var/lib/postgresql/data"]
+volumes:
+  crss-data:
